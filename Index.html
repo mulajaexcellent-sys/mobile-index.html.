@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="MineCare - Surveillance intelligente des pompes centrifuges">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="MineCare">
+
+  <title>MineCare | Pump Monitoring</title>
+
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">M</div>
+      <div>
+        <h1>MINECARE</h1>
+        <small>SMART PUMP MANAGEMENT</small>
+      </div>
+    </div>
+    <span class="connection" id="connection">MODE DÉMO</span>
+  </header>
+
+  <main class="container">
+
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">TABLEAU DE BORD</p>
+        <h2>Surveillance des pompes</h2>
+        <p class="muted">Bienvenue, Technicien</p>
+      </div>
+      <div class="pump-id">P-001</div>
+    </section>
+
+    <section class="status-card">
+      <div>
+        <p class="muted">ÉTAT DE LA POMPE</p>
+        <h2 id="pumpStatus">À l'arrêt</h2>
+        <p id="statusDescription">Système en mode démonstration</p>
+      </div>
+      <div class="status-light" id="statusLight"></div>
+    </section>
+
+    <section class="section">
+      <h3>Paramètres de fonctionnement</h3>
+
+      <div class="metrics">
+
+        <article class="metric">
+          <span>🌡️ Température</span>
+          <strong id="temperature">35 °C</strong>
+          <small>Température simulée</small>
+        </article>
+
+        <article class="metric">
+          <span>〰️ Vibrations</span>
+          <strong id="vibration">1.8 m/s²</strong>
+          <small>Valeur simulée</small>
+        </article>
+
+        <article class="metric">
+          <span>⚙️ Pression</span>
+          <strong id="pressure">1.5 bar</strong>
+          <small>Pression simulée</small>
+        </article>
+
+        <article class="metric">
+          <span>💧 Débit</span>
+          <strong id="flow">8 L/min</strong>
+          <small>Débit simulé</small>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>Intelligence artificielle</h3>
+      <div class="ai-card">
+        <div class="ai-icon">✦</div>
+        <div>
+          <strong id="aiStatus">Analyse de démonstration</strong>
+          <p id="aiMessage">
+            Les mesures affichées ne proviennent pas encore de capteurs réels.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>Commandes de la pompe</h3>
+      <div class="control-card">
+        <p class="muted">
+          Commandes simulées uniquement. Aucun équipement physique n'est connecté.
+        </p>
+        <div class="buttons">
+          <button id="startBtn" class="btn-start">
+            ▶ Démarrer
+          </button>
+          <button id="stopBtn" class="btn-stop">
+            ■ Arrêter
+          </button>
+        </div>
+        <p id="commandMessage" class="command-message">
+          En attente d'une commande.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <h3>Historique des alertes</h3>
+        <button id="clearHistory" class="clear-btn">
+          Effacer
+        </button>
+      </div>
+      <div id="history" class="history">
+        <p class="muted">Aucune alerte enregistrée.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>Informations système</h3>
+      <div class="info-card">
+        <p>Application <strong>MineCare PWA</strong></p>
+        <p>Équipement <strong>Pompe P-001</strong></p>
+        <p>Communication <strong>Non connectée</strong></p>
+        <p>Mode <strong>Démonstration</strong></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <strong>MINECARE</strong>
+    <p>Intelligence artificielle et fiabilité industrielle</p>
+    <small>Projet académique - Électromécanique</small>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
