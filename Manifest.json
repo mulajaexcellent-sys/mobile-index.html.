@@ -1,0 +1,20 @@
+
+{
+  "name": "MineCare - Smart Pump Management",
+  "short_name": "MineCare",
+  "description": "Surveillance intelligente des pompes centrifuges",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
